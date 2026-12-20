@@ -1,6 +1,5 @@
-# ABC Insure (toy insurance web app, converted from the ABC Bank loan app)
+# ABC Insure 
 
-> Conversion notes (what changed, what was deliberately kept): see `CONVERSION_NOTES.md`.
 
 Flask + MySQL backend, plain HTML/CSS/JS frontend. Flask serves both, so there is only one thing to run.
 
